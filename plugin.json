@@ -1,0 +1,9 @@
+{
+  "id": "mezon",
+  "name": "Mezon",
+  "description": "Notifications and commands in Mezon",
+  "version": "1.0.0",
+  "protocol": 1,
+  "capabilities": ["channel"],
+  "hosts": ["*.mezon.ai"]
+}
