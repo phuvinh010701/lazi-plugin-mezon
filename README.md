@@ -36,7 +36,7 @@ In Lazi, open Settings › Integrations, click "Add from folder" and choose `dis
 
 ## Target format
 
-Lazi stores these strings and computes them itself when it moves an old Mezon configuration, so the format must not change between versions. IDs are Mezon IDs in decimal digits, without a sign or leading zeros.
+Lazi stores these strings, so the format must not change between versions. IDs are Mezon IDs in decimal digits, without a sign or leading zeros.
 
 | String | Format | Example |
 |---|---|---|
